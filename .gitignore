@@ -1,0 +1,17 @@
+# build outputs
+build/
+out/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# market data and derived records never go in this repository
+*.pcap
+*.pcap.zst
+*.zst
+*.pcapng
+*.bin
+*.tsv
+*.parquet
+*.csv
+*.dbn
